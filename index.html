@@ -58,6 +58,23 @@
     "email": "contact@vectis-ingenierie.fr",
     "telephone": "+33667498074",
     "url": "https://www.vectis-ingenierie.fr",
+    "logo": "https://www.vectis-ingenierie.fr/logo-carre.png",
+    "image": "https://www.vectis-ingenierie.fr/logo-horizontal.png",
+    "legalName": "VECTIS INGENIERIE",
+    "taxID": "10040397100011",
+    "foundingDate": "2026-01-27",
+    "founder": { "@type": "Person", "name": "Valentin Pras", "jobTitle": "Président" },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "09:00",
+      "closes": "18:00"
+    }],
+    "sameAs": [
+      "https://www.pagesjaunes.fr/pros/65385098",
+      "https://fr.kompass.com/c/vectis-ingenierie/fra0f03c4/",
+      "https://annuaire-entreprises.data.gouv.fr/entreprise/100403971"
+    ],
     "areaServed": ["Roanne", "Mably", "Loire", "Rhône-Alpes"],
     "serviceType": [
       "Bureau d'études structures métalliques",
@@ -67,6 +84,71 @@
       "Ombrières photovoltaïques"
     ],
     "priceRange": "Sur devis"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Quelles prestations propose VECTIS INGENIERIE ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "VECTIS INGENIERIE est un bureau d'études spécialisé en structures métalliques : études et dimensionnement, notes de calcul Eurocodes, plans d'exécution et de fabrication, diagnostics de structures existantes, relevés sur site et assistance technique jusqu'à la fabrication."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "À qui s'adresse le bureau d'études ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Aux entreprises de charpente métallique, maîtres d'œuvre, architectes, industriels et maîtres d'ouvrage qui ont besoin d'une étude, d'un calcul ou de plans pour un ouvrage en acier."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Vos notes de calcul sont-elles conformes aux Eurocodes ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Les notes de calcul sont établies selon les Eurocodes en vigueur et prennent en compte les charges permanentes, d'exploitation, de neige, de vent et de séisme."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quels documents fournissez-vous pour la fabrication ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Plans d'ensemble, plans de fabrication, détails d'assemblages, nomenclatures et fichiers DXF pour la découpe, avec un accompagnement technique jusqu'à la validation finale."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Pouvez-vous vérifier un bâtiment avant la pose de panneaux photovoltaïques ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. VECTIS INGENIERIE vérifie la capacité des bâtiments existants avant installation, conçoit les renforcements nécessaires et étudie les ombrières et carports solaires."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Où intervenez-vous ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Le bureau d'études est basé à Mably, près de Roanne, et intervient dans la Loire et en Rhône-Alpes. Les relevés et inspections se font sur site lorsque la mission le nécessite."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Comment obtenir un devis ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Par le formulaire de contact, par téléphone au 06 67 49 80 74 ou par e-mail à contact@vectis-ingenierie.fr. Le devis est gratuit et sans engagement, avec une réponse sous 48 h."
+        }
+      }
+    ]
   }
   </script>
 
@@ -278,6 +360,25 @@
     }
     .step h3 { font-size: .85rem; text-transform: uppercase; letter-spacing: .04em; font-weight: 800; margin-bottom: 8px; }
     .step p  { font-size: .83rem; color: var(--muted); line-height: 1.55; }
+
+    /* ========================================
+       FAQ
+    ======================================== */
+    .faq { background: var(--light); }
+    .faq-list { max-width: 820px; margin: 0 auto; }
+    .faq-list details { background: #fff; border: 1px solid var(--line); border-radius: var(--r); margin-bottom: 12px; }
+    .faq-list summary {
+      cursor: pointer; list-style: none; padding: 18px 52px 18px 22px; position: relative;
+      font-weight: 700; font-size: .95rem;
+    }
+    .faq-list summary::-webkit-details-marker { display: none; }
+    .faq-list summary::after {
+      content: "+"; position: absolute; right: 22px; top: 50%; transform: translateY(-50%);
+      font-size: 1.3rem; font-weight: 700; color: var(--red); transition: transform var(--t);
+    }
+    .faq-list details[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+    .faq-list summary:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+    .faq-list details p { padding: 0 22px 20px; color: var(--muted); font-size: .92rem; }
 
     /* ========================================
        CONTACT
@@ -639,6 +740,49 @@
         <h3>Échanges</h3>
         <p>Accompagnement technique et ajustements jusqu'à validation finale.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ==============================
+     FAQ (balisage FAQPage en fin de page, même texte)
+============================== -->
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="title-block">
+      <div class="eyebrow">Questions fréquentes</div>
+      <h2 class="h2">Vos questions, nos réponses</h2>
+    </div>
+    <div class="faq-list">
+      <details>
+        <summary>Quelles prestations propose VECTIS INGENIERIE ?</summary>
+        <p>VECTIS INGENIERIE est un bureau d'études spécialisé en structures métalliques : études et dimensionnement, notes de calcul Eurocodes, plans d'exécution et de fabrication, diagnostics de structures existantes, relevés sur site et assistance technique jusqu'à la fabrication.</p>
+      </details>
+      <details>
+        <summary>À qui s'adresse le bureau d'études ?</summary>
+        <p>Aux entreprises de charpente métallique, maîtres d'œuvre, architectes, industriels et maîtres d'ouvrage qui ont besoin d'une étude, d'un calcul ou de plans pour un ouvrage en acier.</p>
+      </details>
+      <details>
+        <summary>Vos notes de calcul sont-elles conformes aux Eurocodes ?</summary>
+        <p>Oui. Les notes de calcul sont établies selon les Eurocodes en vigueur et prennent en compte les charges permanentes, d'exploitation, de neige, de vent et de séisme.</p>
+      </details>
+      <details>
+        <summary>Quels documents fournissez-vous pour la fabrication ?</summary>
+        <p>Plans d'ensemble, plans de fabrication, détails d'assemblages, nomenclatures et fichiers DXF pour la découpe, avec un accompagnement technique jusqu'à la validation finale.</p>
+      </details>
+      <details>
+        <summary>Pouvez-vous vérifier un bâtiment avant la pose de panneaux photovoltaïques ?</summary>
+        <p>Oui. VECTIS INGENIERIE vérifie la capacité des bâtiments existants avant installation, conçoit les renforcements nécessaires et étudie les ombrières et carports solaires.</p>
+      </details>
+      <details>
+        <summary>Où intervenez-vous ?</summary>
+        <p>Le bureau d'études est basé à Mably, près de Roanne, et intervient dans la Loire et en Rhône-Alpes. Les relevés et inspections se font sur site lorsque la mission le nécessite.</p>
+      </details>
+      <details>
+        <summary>Comment obtenir un devis ?</summary>
+        <p>Par le formulaire de contact, par téléphone au 06 67 49 80 74 ou par e-mail à contact@vectis-ingenierie.fr. Le devis est gratuit et sans engagement, avec une réponse sous 48 h.</p>
+      </details>
     </div>
   </div>
 </section>
